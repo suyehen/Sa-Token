@@ -15,6 +15,7 @@
 	<description>An open-source, free, and one-stop Java authentication framework that makes authentication simple and elegant!</description>
 	<url>https://github.com/dromara/sa-token</url>
 
+
 	
 	<!-- 所有模块 -->
 	<modules>
